@@ -12,9 +12,9 @@ import TapToReveal from "@/components/TapToReveal"
 import MusicPlayer from "@/components/MusicPlayer"
 
 // Change this to your anniversary date
-const ANNIVERSARY_DATE = "2025-08-02T12:00:00"
+const ANNIVERSARY_DATE = "2023-03-04T12:00:00"
 // Change this to the date you got together
-const TOGETHER_DATE = "2019-08-02T12:00:00"
+const TOGETHER_DATE = "2023-03-04T12:00:00"
 
 export default function Home() {
   const [loading, setLoading] = useState(true)
@@ -73,7 +73,7 @@ From our first meeting to today, you've filled my life with joy, laughter, and u
 As we celebrate another year together, I want you to know that my love for you grows stronger with each passing day. You are my best friend, my confidant, and my soulmate.
 Happy Anniversary, my love! Here's to many more years of creating beautiful memories together.
 With all my heart,
-Yash Kewat`
+Ami`
 
   return (
     <main className="min-h-screen overflow-x-hidden bg-gradient-to-br from-pink-100 via-purple-50 to-blue-100">
@@ -126,7 +126,7 @@ Yash Kewat`
             <Countdown targetDate={ANNIVERSARY_DATE} onComplete={handleCountdownComplete} />
           </motion.div>
         ) : showTapToReveal ? (
-          <TapToReveal key="tap-to-reveal" onReveal={handleReveal} />
+          <TapToReveal key="Klik Aku hahaha" onReveal={handleReveal} />
         ) : (
           <>
             <MusicPlayer playSong={playSong} />
@@ -169,7 +169,7 @@ Yash Kewat`
                 transition={{ delay: 1.5 }}
                 className="text-center mt-16 mb-8 text-pink-600"
               >
-                <p className="text-lg font-medium">Made with ❤️ by YASH KEWAT</p>
+                <p className="text-lg font-medium">Made with ❤️ by AMI</p>
               </motion.footer>
             </motion.div>
           </>
